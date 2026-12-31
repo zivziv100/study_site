@@ -1,0 +1,103 @@
+@import url("https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&display=swap");
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #17151c;
+  color: #f4f1f8;
+  font-family: Rubik, sans-serif;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 24px;
+}
+h1 {
+    font-size: 56px;
+}
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 28px 24px;
+}
+li {
+    background: #322d3d;
+    padding: 10px 16px;
+    border-radius: 12px;
+    margin-bottom: 8px;
+}
+
+section {
+  background: #231f2b;
+  border-radius: 24px;
+  overflow: hidden;
+  margin-bottom: 32px;
+}
+
+h2 {
+  margin: 0;
+  padding: 14px 28px;
+  color: #1b1820;
+}
+
+h3 {
+  margin: 20px 28px 12px;
+}
+
+.year-1 h2 {
+  background: #ff8f78;
+}
+.year-2 h2 {
+  background: #f3c950;
+}
+.year-3 h2 {
+  background: #73cdc4;
+}
+.year-4 h2 {
+  background: #bda8ff;
+}
+
+.semesters {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+nav a {
+  padding: 10px 14px;
+  border-radius: 22px;
+  color: #1b1820;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.year-1 h2,
+nav .year-1 {
+  background: #ff8f78;
+}
+.year-2 h2,
+nav .year-2 {
+    background: #f3c950;
+}
+.year-3 h2,
+nav .year-3 {
+    background: #73cdc4;
+}
+.year-4 h2,
+nav .year-4 {
+    background: #bda8ff;
+}
+
+@media (max-width: 700px) {
+  .semesters {
+    grid-template-columns: 1fr;
+  }
+  h1 {
+    font-size: 40px;
+  }
+}
