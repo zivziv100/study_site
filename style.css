@@ -80,6 +80,10 @@ nav .year-4 {
     background: #bda8ff;
 }
 
+a {
+  color: #f4f1f8;
+}
+
 @media (max-width: 700px) {
   .semesters {
     grid-template-columns: 1fr;
