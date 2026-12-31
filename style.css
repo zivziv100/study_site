@@ -43,19 +43,6 @@ h3 {
   margin: 20px 28px 12px;
 }
 
-.year-1 h2 {
-  background: #ff8f78;
-}
-.year-2 h2 {
-  background: #f3c950;
-}
-.year-3 h2 {
-  background: #73cdc4;
-}
-.year-4 h2 {
-  background: #bda8ff;
-}
-
 .semesters {
   display: grid;
   grid-template-columns: 1fr 1fr;
