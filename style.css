@@ -89,6 +89,16 @@ li a:hover {
   color: #ff8f78;
 }
 
+#search {
+  background: #322d3d;
+  padding: 10px 16px;
+  border-radius: 12px;
+  color: #f4f1f8;
+  border: none;
+  font: inherit;
+  margin-bottom: 32px;
+}
+
 @media (max-width: 700px) {
   .semesters {
     grid-template-columns: 1fr;
